@@ -1,7 +1,7 @@
 # Nvivo Plus
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Nvivo-Plus-2026-Latest-Version)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Nvivo-Plus-2026-Latest-Version)
+> #### Archive Раsswоrd: `2026`
 
 
 Nvivo Plus is a versatile Windows software utility engineered to boost everyday productivity, streamline digital workflows, and simplify complex tasks.
